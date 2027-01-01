@@ -1,0 +1,82 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/layout.json",
+  "id": "place",
+  "items": [
+    {
+      "key": "icon",
+      "type": "pixmap",
+      "rect": [
+        10,
+        14,
+        72,
+        72
+      ]
+    },
+    {
+      "key": "name",
+      "type": "text",
+      "rect": [
+        92,
+        12,
+        98,
+        22
+      ],
+      "font": {
+        "size": 16,
+        "weight": 600
+      },
+      "color": "#ffffff",
+      "alignment": "left",
+      "text-overflow": "ellipsis"
+    },
+    {
+      "key": "chapter",
+      "type": "text",
+      "rect": [
+        92,
+        35,
+        98,
+        19
+      ],
+      "font": {
+        "size": 14,
+        "weight": 400
+      },
+      "color": "#b8b0b0",
+      "alignment": "left",
+      "text-overflow": "ellipsis"
+    },
+    {
+      "key": "left",
+      "type": "text",
+      "rect": [
+        92,
+        55,
+        98,
+        19
+      ],
+      "font": {
+        "size": 14,
+        "weight": 400
+      },
+      "color": "#b8b0b0",
+      "alignment": "left",
+      "text-overflow": "ellipsis"
+    },
+    {
+      "key": "bar",
+      "type": "bar",
+      "rect": [
+        92,
+        79,
+        98,
+        8
+      ],
+      "value": 0,
+      "subtype": 4,
+      "border_w": 0,
+      "bar_bg_c": "#444444",
+      "bar_fill_c": "#ffc94d"
+    }
+  ]
+}

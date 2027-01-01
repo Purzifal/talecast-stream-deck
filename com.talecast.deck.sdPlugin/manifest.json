@@ -1,0 +1,269 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.talecast.deck",
+  "Name": "Talecast",
+  "Version": "0.1.1.0",
+  "Author": "Talecast",
+  "Description": "Controls the book playing in Talecast on this PC, and shows what it is doing.",
+  "Icon": "images/plugin",
+  "Category": "Talecast",
+  "CategoryIcon": "images/category",
+  "CodePath": "plugin.js",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Nodejs": {
+    "Version": "24"
+  },
+  "Actions": [
+    {
+      "Name": "Play or pause",
+      "UUID": "com.talecast.deck.play",
+      "Icon": "images/play",
+      "Tooltip": "Plays or pauses. The key shows the cover. If no book is open, it carries on with the last one.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/play",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Back 15 seconds",
+      "UUID": "com.talecast.deck.back",
+      "Icon": "images/back",
+      "Tooltip": "Goes back 15 seconds.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/back",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Forward 30 seconds",
+      "UUID": "com.talecast.deck.forward",
+      "Icon": "images/forward",
+      "Tooltip": "Goes forward 30 seconds.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/forward",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Previous chapter",
+      "UUID": "com.talecast.deck.previous",
+      "Icon": "images/previous",
+      "Tooltip": "Goes to the start of the chapter, or to the one before.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/previous",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Next chapter",
+      "UUID": "com.talecast.deck.next",
+      "Icon": "images/next",
+      "Tooltip": "Goes to the next chapter.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/next",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Volume up",
+      "UUID": "com.talecast.deck.louder",
+      "Icon": "images/louder",
+      "Tooltip": "Makes Talecast louder. Hold it to keep going.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/louder",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Volume down",
+      "UUID": "com.talecast.deck.quieter",
+      "Icon": "images/quieter",
+      "Tooltip": "Makes Talecast quieter. Hold it to keep going.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/quieter",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Mute",
+      "UUID": "com.talecast.deck.mute",
+      "Icon": "images/mute",
+      "Tooltip": "Turns the sound of Talecast off and on, and shows the volume.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/mute",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Speed",
+      "UUID": "com.talecast.deck.speed",
+      "Icon": "images/speed",
+      "Tooltip": "Changes to the next speed (audiobooks only).",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/speed",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Who is reading",
+      "UUID": "com.talecast.deck.reader",
+      "Icon": "images/reader",
+      "Tooltip": "Changes between the audiobook and your trained voices.",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/reader",
+          "ShowTitle": false
+        }
+      ]
+    },
+    {
+      "Name": "Place in the book",
+      "UUID": "com.talecast.deck.place",
+      "Icon": "images/place",
+      "Tooltip": "Moves through the book, and shows the cover, chapter and time left.",
+      "Controllers": [
+        "Encoder"
+      ],
+      "States": [
+        {
+          "Image": "images/place"
+        }
+      ],
+      "Encoder": {
+        "layout": "layouts/place.json",
+        "Icon": "images/place",
+        "TriggerDescription": {
+          "Rotate": "Move 10 seconds",
+          "Push": "Play or pause",
+          "Touch": "Play or pause"
+        }
+      }
+    },
+    {
+      "Name": "Chapters",
+      "UUID": "com.talecast.deck.chapters",
+      "Icon": "images/chapters",
+      "Tooltip": "Moves between chapters.",
+      "Controllers": [
+        "Encoder"
+      ],
+      "States": [
+        {
+          "Image": "images/chapters"
+        }
+      ],
+      "Encoder": {
+        "layout": "layouts/words.json",
+        "Icon": "images/chapters",
+        "TriggerDescription": {
+          "Rotate": "Change chapter",
+          "Push": "Play or pause",
+          "Touch": "Play or pause"
+        }
+      }
+    },
+    {
+      "Name": "Volume",
+      "UUID": "com.talecast.deck.volume-dial",
+      "Icon": "images/volume",
+      "Tooltip": "Changes the volume of Talecast.",
+      "Controllers": [
+        "Encoder"
+      ],
+      "States": [
+        {
+          "Image": "images/volume"
+        }
+      ],
+      "Encoder": {
+        "layout": "layouts/volume.json",
+        "Icon": "images/volume",
+        "TriggerDescription": {
+          "Rotate": "Change the volume",
+          "Push": "Mute",
+          "Touch": "Mute"
+        }
+      }
+    },
+    {
+      "Name": "Speed dial",
+      "UUID": "com.talecast.deck.speed-dial",
+      "Icon": "images/speed",
+      "Tooltip": "Changes the reading speed (audiobooks only).",
+      "Controllers": [
+        "Encoder"
+      ],
+      "States": [
+        {
+          "Image": "images/speed"
+        }
+      ],
+      "Encoder": {
+        "layout": "layouts/words.json",
+        "Icon": "images/speed",
+        "TriggerDescription": {
+          "Rotate": "Change the speed",
+          "Push": "Back to 1x",
+          "Touch": "Play or pause"
+        }
+      }
+    }
+  ]
+}

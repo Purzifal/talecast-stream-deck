@@ -1,0 +1,4 @@
+# Made by packing. These go in a release instead.
+*.streamDeckPlugin
+node_modules/
+com.talecast.deck.sdPlugin/LICENSE.txt

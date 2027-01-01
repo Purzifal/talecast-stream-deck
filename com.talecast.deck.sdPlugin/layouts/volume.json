@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/layout.json",
+  "id": "volume",
+  "items": [
+    {
+      "key": "icon",
+      "type": "pixmap",
+      "rect": [
+        16,
+        26,
+        48,
+        48
+      ]
+    },
+    {
+      "key": "value",
+      "type": "text",
+      "rect": [
+        76,
+        16,
+        108,
+        36
+      ],
+      "font": {
+        "size": 26,
+        "weight": 600
+      },
+      "color": "#ffffff",
+      "alignment": "right",
+      "text-overflow": "ellipsis"
+    },
+    {
+      "key": "bar",
+      "type": "bar",
+      "rect": [
+        76,
+        62,
+        108,
+        12
+      ],
+      "value": 0,
+      "subtype": 4,
+      "border_w": 0,
+      "bar_bg_c": "#444444",
+      "bar_fill_c": "#ffc94d"
+    }
+  ]
+}
